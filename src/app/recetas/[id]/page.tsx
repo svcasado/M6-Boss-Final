@@ -27,7 +27,7 @@ export default async function RecetaPage({
       <p className="mt-2">
         {receta.cuisine} · {receta.prepTimeMinutes} min
       </p>
-      <ul className="mt-2 list-disc pl-6">
+      <ul className="mt-2">
         {receta.ingredients.map((i) => (
           <li key={i}>{i}</li>
         ))}
